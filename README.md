@@ -25,10 +25,6 @@ Useful things. Playful things.
 | **薪动 · Golden Hour** | Web App · Browser | Watch an estimate of your work income grow in real time, then review the day, month, and year. | [View product ↗](https://www.mogoostudio.com/golden-hour/) |
 | **拼一页** | WeChat Mini Program | Arrange photos, add text, and export your collage as one complete image. | [View product ↗](https://www.mogoostudio.com/#pinyiye) |
 
-<sub>**拼一页** — scan with WeChat to open</sub>
-
-<img src="assets/wechat-code.jpg" width="150" alt="拼一页 WeChat Mini Program code" />
-
 ### Codex Plugins
 
 | Plugin | Description | Repository |
